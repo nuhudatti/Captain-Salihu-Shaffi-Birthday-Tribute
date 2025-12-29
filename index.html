@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Primary Meta -->
+<title>Captain Salihu Shaffi · Birthday Tribute · December 29</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="A timeless birthday tribute honoring Captain Salihu Shaffi — Presidential Pilot, Aviation Pioneer, and Beloved Patriarch. Celebrating a legacy of service, leadership, and quiet excellence on December 29.">
+<meta name="author" content="The Shaffi Legacy">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0b1c2d">
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+<!-- Font Awesome CSS -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+<!-- Open Graph / Facebook / WhatsApp -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Captain Salihu Shaffi · Birthday Tribute">
+<meta property="og:description" content="December 29 — A digital monument honoring Captain Salihu Shaffi, Presidential Pilot, Aviation Pioneer, and Beloved Patriarch. A legacy written in sky.">
+<meta property="og:url" content="https://shaffi-legacy.com">
+<meta property="og:image" content="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/svgs/solid/plane.svg">
+
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Captain Salihu Shaffi · Birthday Tribute">
+<meta name="twitter:description" content="A timeless birthday tribute celebrating the life and legacy of Captain Salihu Shaffi — Presidential Pilot, Aviation Pioneer, and Beloved Patriarch.">
+<meta name="twitter:image" content="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/svgs/solid/plane.svg">
+
+<!-- SEO / Keywords -->
+<meta name="keywords" content="Captain Salihu Shaffi, Presidential Pilot, Aviation Pioneer, Nigerian Aviation, Birthday Tribute, Legacy, Aviation Leader, December 29">
+
+<!-- Compatibility -->
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --sky-deep: #0a192f;
+            --sky-dusk: #0c2d48;
+            --sky-twilight: #0a3d62;
+            --golden-hour: #d4af37;
+            --cloud-white: #f8f9fa;
+            --transition-slow: all 1.2s cubic-bezier(0.165, 0.84, 0.44, 1);
+            --transition-medium: all 0.7s cubic-bezier(0.19, 1, 0.22, 1);
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--sky-deep);
+            color: var(--cloud-white);
+            overflow-x: hidden;
+            line-height: 1.8;
+            font-weight: 300;
+        }
+        
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            line-height: 1.2;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+        
+        /* Sky Canvas */
+        #sky-canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -2;
+            opacity: 0.7;
+        }
+        
+        /* Hero Section - The Takeoff */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            position: relative;
+            padding-top: 6rem;
+            overflow: hidden;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(ellipse at center, transparent 30%, var(--sky-deep) 70%);
+            z-index: -1;
+        }
+        
+        .date-badge {
+            display: inline-block;
+            background: rgba(212, 175, 55, 0.1);
+            color: var(--golden-hour);
+            padding: 0.5rem 1.5rem;
+            border-radius: 50px;
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            font-size: 0.9rem;
+            letter-spacing: 2px;
+            margin-bottom: 3rem;
+            backdrop-filter: blur(10px);
+            animation: fadeInUp 1.5s ease-out 0.3s both;
+        }
+        
+        .hero-title {
+            font-size: clamp(3rem, 8vw, 6rem);
+            font-weight: 900;
+            margin-bottom: 1.5rem;
+            background: linear-gradient(to right, #f8f9fa, #e9ecef, #d4af37);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            animation: fadeInUp 1.5s ease-out 0.5s both;
+        }
+        
+        .hero-subtitle {
+            font-size: clamp(1.2rem, 3vw, 1.8rem);
+            font-weight: 300;
+            max-width: 800px;
+            margin-bottom: 3rem;
+            opacity: 0.9;
+            animation: fadeInUp 1.5s ease-out 0.7s both;
+        }
+        
+        .altitude-indicator {
+            position: absolute;
+            right: 2rem;
+            bottom: 2rem;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            font-size: 0.9rem;
+            color: rgba(248, 249, 250, 0.5);
+            animation: fadeIn 2s ease-out 1.5s both;
+        }
+        
+        .altitude-line {
+            width: 100px;
+            height: 1px;
+            background: rgba(248, 249, 250, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .altitude-line::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--golden-hour);
+            transform: translateX(-100%);
+            animation: altitudeRise 3s ease-out 2s both;
+        }
+        
+        /* Birthday Dedication - Cruising Altitude */
+        .birthday-dedication {
+            padding: 10rem 0;
+            position: relative;
+        }
+        
+        .dedication-container {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+        }
+        
+        .section-label {
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            color: var(--golden-hour);
+            margin-bottom: 2rem;
+            display: block;
+            opacity: 0.7;
+        }
+        
+        .poetic-text {
+            font-size: clamp(1.5rem, 3vw, 2.2rem);
+            font-weight: 300;
+            line-height: 1.6;
+            margin-bottom: 4rem;
+            position: relative;
+        }
+        
+        .poetic-text::before {
+            content: '“';
+            position: absolute;
+            top: -2rem;
+            left: -1.5rem;
+            font-size: 5rem;
+            color: rgba(212, 175, 55, 0.2);
+            font-family: 'Playfair Display', serif;
+        }
+        
+        .signature {
+            text-align: right;
+            font-style: italic;
+            color: rgba(248, 249, 250, 0.7);
+            margin-top: 3rem;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(212, 175, 55, 0.2);
+        }
+        
+        /* Legacy Timeline - The Flight Path */
+        .legacy-section {
+            padding: 10rem 0;
+            position: relative;
+        }
+        
+        .timeline {
+            position: relative;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: linear-gradient(to bottom, transparent, rgba(212, 175, 55, 0.3), transparent);
+            transform: translateX(-50%);
+        }
+        
+        .milestone {
+            position: relative;
+            margin-bottom: 8rem;
+            opacity: 0;
+            transform: translateY(30px);
+            transition: var(--transition-medium);
+        }
+        
+        .milestone.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .milestone:nth-child(odd) {
+            padding-right: calc(50% + 3rem);
+            text-align: right;
+        }
+        
+        .milestone:nth-child(even) {
+            padding-left: calc(50% + 3rem);
+        }
+        
+        .milestone-marker {
+            position: absolute;
+            top: 0;
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            background: var(--sky-deep);
+            border: 3px solid var(--golden-hour);
+            z-index: 1;
+        }
+        
+        .milestone:nth-child(odd) .milestone-marker {
+            right: calc(50% - 8px);
+        }
+        
+        .milestone:nth-child(even) .milestone-marker {
+            left: calc(50% - 8px);
+        }
+        
+        .milestone-year {
+            font-size: 1.2rem;
+            color: var(--golden-hour);
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+        
+        .milestone-title {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: var(--cloud-white);
+        }
+        
+        .milestone-content {
+            color: rgba(248, 249, 250, 0.8);
+            font-size: 1.1rem;
+            line-height: 1.7;
+        }
+        
+        /* Closing Honor - The Landing */
+        .closing-honor {
+            min-height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 6rem 0;
+            position: relative;
+        }
+        
+        .honor-title {
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            margin-bottom: 3rem;
+            max-width: 800px;
+            background: linear-gradient(to right, #f8f9fa, #d4af37);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        
+        .eternal-badge {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 2px solid rgba(212, 175, 55, 0.3);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 3rem auto;
+            position: relative;
+            animation: eternalRotation 60s linear infinite;
+        }
+        
+        .eternal-badge::before {
+            content: '✈️';
+            font-size: 3rem;
+            animation: eternalRotation 60s linear infinite reverse;
+        }
+        
+        .eternal-badge::after {
+            content: '';
+            position: absolute;
+            top: -10px;
+            left: -10px;
+            right: -10px;
+            bottom: -10px;
+            border-radius: 50%;
+            border: 1px solid rgba(212, 175, 55, 0.1);
+            animation: eternalRotation 120s linear infinite;
+        }
+        
+        /* Footer */
+        footer {
+            padding: 4rem 0;
+            text-align: center;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            color: rgba(248, 249, 250, 0.5);
+            font-size: 0.9rem;
+        }
+        
+        .footer-note {
+            max-width: 600px;
+            margin: 0 auto 2rem;
+            line-height: 1.6;
+        }
+        
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        @keyframes altitudeRise {
+            0% { transform: translateX(-100%); }
+            100% { transform: translateX(0); }
+        }
+        
+        @keyframes eternalRotation {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        
+        @keyframes cloudFloat {
+            0% { transform: translateX(-100px) translateY(0); }
+            100% { transform: translateX(calc(100vw + 100px)) translateY(-20px); }
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .timeline::before {
+                left: 30px;
+            }
+            
+            .milestone {
+                padding-left: 60px !important;
+                padding-right: 2rem !important;
+                text-align: left !important;
+            }
+            
+            .milestone-marker {
+                left: 22px !important;
+                right: auto !important;
+            }
+            
+            .container {
+                padding: 0 1.5rem;
+            }
+            
+            .hero-title {
+                font-size: clamp(2.5rem, 10vw, 4rem);
+            }
+        }
+        
+        /* Scroll Progress */
+        .scroll-progress {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background: linear-gradient(to right, var(--sky-deep), var(--golden-hour));
+            transform-origin: 0 50%;
+            transform: scaleX(0);
+            z-index: 1000;
+        }
+    </style>
+</head>
+<body>
+    <!-- Sky Canvas -->
+    <canvas id="sky-canvas"></canvas>
+    
+    <!-- Scroll Progress -->
+    <div class="scroll-progress"></div>
+    
+    <!-- Hero Section -->
+    <section class="hero container">
+        <div class="date-badge">December 29 · Eternal</div>
+        <h1 class="hero-title">Captain Salihu Shaffi</h1>
+        <p class="hero-subtitle">Presidential Pilot · Aviation Pioneer · Beloved Patriarch</p>
+        <p class="hero-subtitle" style="font-size: 1.2rem; opacity: 0.7; animation-delay: 0.9s;">
+            Today, we honor not just the passing of years, but the accumulation of legacy.
+        </p>
+        <div class="altitude-indicator">
+            <div class="altitude-line"></div>
+            <span>70+ Years · Cruising Altitude</span>
+        </div>
+    </section>
+    
+    <!-- Birthday Dedication -->
+    <section class="birthday-dedication container">
+        <div class="dedication-container">
+            <span class="section-label">A Birthday Monologue</span>
+            <div class="poetic-text">
+                Some men measure life in years.<br>
+                You measured it in altitude.<br><br>
+                
+                Some count birthdays.<br>
+                You counted horizons crossed, storms navigated,<br>
+                and the quiet trust of a nation carried safely home.<br><br>
+                
+                Today marks another orbit around the sun,<br>
+                but your true journey was always vertical —<br>
+                a steady ascent through clouds of challenge<br>
+                into the clear blue of legacy.
+            </div>
+            <div class="signature">
+                — For the Captain who taught us that true altitude<br>
+                is measured not in feet, but in character
+            </div>
+        </div>
+    </section>
+    
+    <!-- Legacy Timeline -->
+    <section class="legacy-section">
+        <div class="container">
+            <span class="section-label" style="text-align: center; display: block;">The Flight Path</span>
+            <h2 style="text-align: center; font-size: clamp(2rem, 5vw, 3rem); margin-bottom: 6rem;">A Legacy Written in Sky</h2>
+            
+            <div class="timeline">
+                <div class="milestone">
+                    <div class="milestone-marker"></div>
+                    <div class="milestone-year">1950</div>
+                    <h3 class="milestone-title">The Dawn of Destiny</h3>
+                    <div class="milestone-content">
+                        Born on December 29, a soul destined not just to walk the earth but to command the skies. From humble beginnings, the foundation was laid for extraordinary ascent.
+                    </div>
+                </div>
+                
+                <div class="milestone">
+                    <div class="milestone-marker"></div>
+                    <div class="milestone-year">1970s</div>
+                    <h3 class="milestone-title">Engineering Foundations</h3>
+                    <div class="milestone-content">
+                        With the precision of an engineer and the patience of a believer, you built the technical foundation that would later become your cockpit mastery. Every calculation mattered.
+                    </div>
+                </div>
+                
+                <div class="milestone">
+                    <div class="milestone-marker"></div>
+                    <div class="milestone-year">1980s</div>
+                    <h3 class="milestone-title">Earning Wings</h3>
+                    <div class="milestone-content">
+                        Transitioning from engineering to aviation required more than training — it demanded transformation. You earned not just wings, but the right to carry responsibility at 30,000 feet.
+                    </div>
+                </div>
+                
+                <div class="milestone">
+                    <div class="milestone-marker"></div>
+                    <div class="milestone-year">1985-1993</div>
+                    <h3 class="milestone-title">Presidential Pilot</h3>
+                    <div class="milestone-content">
+                        As Chief Pilot to President Ibrahim Babangida, you carried the nation's leadership through history's pivotal moments. In that cockpit, you weren't just flying a plane — you were navigating destiny.
+                    </div>
+                </div>
+                
+                <div class="milestone">
+                    <div class="milestone-marker"></div>
+                    <div class="milestone-year">Lifetime</div>
+                    <h3 class="milestone-title">Aviation Legacy</h3>
+                    <div class="milestone-content">
+                        For over 50 years, you shaped Nigerian aviation — mentoring generations, elevating standards, and proving that true leadership doesn't shout from boardrooms; it demonstrates excellence from the cockpit.
+                    </div>
+                </div>
+                
+                <div class="milestone">
+                    <div class="milestone-marker"></div>
+                    <div class="milestone-year">Present</div>
+                    <h3 class="milestone-title">The Patriarch</h3>
+                    <div class="milestone-content">
+                        Your greatest navigation wasn't through physical clouds, but through the complex weather of raising seven remarkable children. You gave them the coordinates for excellence and the runway for their own takeoffs.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Closing Honor -->
+    <section class="closing-honor container">
+        <span class="section-label" style="text-align: center; display: block;">The Eternal Honor</span>
+        <h2 class="honor-title">Happy Birthday, Captain</h2>
+        
+        <div style="max-width: 800px; margin: 0 auto 3rem;">
+            <p style="font-size: 1.3rem; line-height: 1.8; margin-bottom: 2rem;">
+                Today, on December 29, we don't just celebrate another year.<br>
+                We celebrate the continued ascent of a legacy that has already reached cruising altitude.
+            </p>
+            
+            <p style="font-size: 1.3rem; line-height: 1.8; margin-bottom: 2rem; font-style: italic; color: rgba(212, 175, 55, 0.9);">
+                The world knows pilots who fly planes.<br>
+                We know the pilot who flew history.
+            </p>
+            
+            <p style="font-size: 1.3rem; line-height: 1.8;">
+                May your skies remain clear, your horizons limitless,<br>
+                and your legacy continue to ascend through generations.
+            </p>
+        </div>
+        
+        <div class="eternal-badge"></div>
+        
+        <div style="margin-top: 4rem; font-size: 1.1rem; color: rgba(248, 249, 250, 0.7);">
+            With eternal respect and birthday honor,<br>
+            <span style="color: var(--golden-hour); font-size: 1.3rem; margin-top: 1rem; display: block;">The Shaffi Legacy</span>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="container">
+        <div class="footer-note">
+            This digital monument was created to honor Captain Salihu Shaffi on his birthday, December 29. 
+            It stands as a testament to a life of service, leadership, and quiet excellence that transcends time.
+        </div>
+        <div>© 2025 · A Timeless Tribute · All Honor Preserved</div>
+    </footer>
+
+    <script>
+        // Initialize Canvas for Sky Effect
+        const canvas = document.getElementById('sky-canvas');
+        const ctx = canvas.getContext('2d');
+        
+        function resizeCanvas() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        }
+        
+        resizeCanvas();
+        window.addEventListener('resize', resizeCanvas);
+        
+        // Create Stars
+        const stars = [];
+        const starCount = window.innerWidth < 768 ? 100 : 200;
+        
+        for (let i = 0; i < starCount; i++) {
+            stars.push({
+                x: Math.random() * canvas.width,
+                y: Math.random() * canvas.height,
+                size: Math.random() * 1.5,
+                brightness: Math.random() * 0.5 + 0.2,
+                speed: Math.random() * 0.3 + 0.1
+            });
+        }
+        
+        // Animate Stars
+        function animateStars() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            
+            // Draw subtle gradient background
+            const gradient = ctx.createLinearGradient(0, 0, 0, canvas.height);
+            gradient.addColorStop(0, '#0a192f');
+            gradient.addColorStop(1, '#0c2d48');
+            ctx.fillStyle = gradient;
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
+            
+            // Draw stars
+            stars.forEach(star => {
+                ctx.beginPath();
+                ctx.arc(star.x, star.y, star.size, 0, Math.PI * 2);
+                ctx.fillStyle = `rgba(255, 255, 255, ${star.brightness})`;
+                ctx.fill();
+                
+                // Move stars slowly
+                star.y -= star.speed;
+                if (star.y < -10) {
+                    star.y = canvas.height + 10;
+                    star.x = Math.random() * canvas.width;
+                }
+            });
+            
+            requestAnimationFrame(animateStars);
+        }
+        
+        animateStars();
+        
+        // Scroll Progress
+        const scrollProgress = document.querySelector('.scroll-progress');
+        
+        function updateScrollProgress() {
+            const windowHeight = window.innerHeight;
+            const documentHeight = document.documentElement.scrollHeight - windowHeight;
+            const scrolled = window.scrollY;
+            
+            const progress = scrolled / documentHeight;
+            scrollProgress.style.transform = `scaleX(${progress})`;
+        }
+        
+        window.addEventListener('scroll', updateScrollProgress);
+        
+        // Timeline Animation on Scroll
+        const milestones = document.querySelectorAll('.milestone');
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, {
+            threshold: 0.2,
+            rootMargin: '0px 0px -50px 0px'
+        });
+        
+        milestones.forEach(milestone => {
+            observer.observe(milestone);
+        });
+        
+        // Add subtle cloud elements
+        function createClouds() {
+            const cloudContainer = document.createElement('div');
+            cloudContainer.style.position = 'fixed';
+            cloudContainer.style.top = '0';
+            cloudContainer.style.left = '0';
+            cloudContainer.style.width = '100%';
+            cloudContainer.style.height = '100%';
+            cloudContainer.style.pointerEvents = 'none';
+            cloudContainer.style.zIndex = '-1';
+            document.body.appendChild(cloudContainer);
+            
+            for (let i = 0; i < 5; i++) {
+                const cloud = document.createElement('div');
+                cloud.style.position = 'absolute';
+                cloud.style.width = Math.random() * 200 + 100 + 'px';
+                cloud.style.height = '60px';
+                cloud.style.background = 'radial-gradient(ellipse at center, rgba(255,255,255,0.03) 0%, transparent 70%)';
+                cloud.style.borderRadius = '50%';
+                cloud.style.top = Math.random() * 80 + 10 + '%';
+                cloud.style.left = '-200px';
+                cloud.style.animation = `cloudFloat ${Math.random() * 60 + 120}s linear infinite`;
+                cloud.style.animationDelay = Math.random() * 30 + 's';
+                cloudContainer.appendChild(cloud);
+            }
+        }
+        
+        createClouds();
+        
+        // Initialize all animations
+        window.addEventListener('load', () => {
+            // Add a subtle birthday message in console
+            console.log('%c🎂 Happy Birthday, Captain Salihu Shaffi! ✈️', 'color: #d4af37; font-size: 18px; font-weight: bold;');
+            console.log('%cToday we celebrate a legacy that reaches beyond the clouds.', 'color: #888; font-size: 14px;');
+        });
+    </script>
+</body>
+</html>
